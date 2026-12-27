@@ -31,6 +31,8 @@ from strands.models.openai import OpenAIModel  # noqa: E402
 
 from loopfence import FenceConfig, LoopFence  # noqa: E402
 
+import utils.transport
+import utils.session
 # ── Ambiguous tools: they never say "done", so the agent keeps retrying ─────────
 
 

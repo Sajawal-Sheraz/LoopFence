@@ -35,6 +35,8 @@ from strands.models.openai import OpenAIModel  # noqa: E402
 
 from loopfence import FenceConfig, LoopFence  # noqa: E402
 
+import utils.transport
+import utils.session
 SAFETY_CEILING = 25  # demo-only cap so the unfenced run cannot spin forever
 
 
